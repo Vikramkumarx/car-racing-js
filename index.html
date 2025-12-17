@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="styles.css" />
+  <script src="script.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#050510" />
+  <title>Neon Racer</title>
+  <meta name="description" content="Neon Racer - High speed cyberpunk racing game." />
+</head>
+
+<body>
+  <div class="game-container">
+    <div class="hud">
+      <div class="score">
+        <div class="label">Score</div>
+        <div class="value" id="scoreValue">0</div>
+      </div>
+      <div class="speed">
+        <div class="label">Speed</div>
+        <div class="value" id="speedValue">0</div>
+      </div>
+      <div class="high-score">
+        <div class="label">High Score</div>
+        <div class="value" id="highScoreValue">0</div>
+      </div>
+      <div class="total-cash" style="color: gold; text-shadow: 0 0 10px gold;">
+        <div class="label">Cash</div>
+        <div class="value" id="totalCashValue">0</div>
+      </div>
+    </div>
+
+    <button id="shootBtn"
+      style="position: absolute; bottom: 20px; right: 20px; width: 60px; height: 60px; border-radius: 50%; background: rgba(255, 0, 0, 0.5); border: 2px solid white; z-index: 100; font-size: 24px; display: none;">🔫</button>
+
+    <div class="game-area" id="gameArea"></div>
+
+    <div class="start-screen" id="startScreen">
+      <h1>Neon Racer</h1>
+      <p>Avoid collisions. Collect coins.</p>
+      <button class="btn-start" id="startBtn">Start Race</button>
+    </div>
+
+    <div id="pauseScreen" class="pause-screen hide">
+      <h2>Paused</h2>
+      <p id="pauseScore">Current Score: 0</p>
+      <p>Press SPACE to Resume</p>
+    </div>
+  </div>
+</body>
+
+</html>
