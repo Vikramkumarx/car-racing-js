@@ -4,7 +4,17 @@
 
 🎮 **Play Live:** [https://js-racing-main-tau.vercel.app](https://js-racing-main-tau.vercel.app)
 
-![Game Screenshot](https://via.placeholder.com/800x400?text=Neon+Racer+Gameplay)
+🎮 **Play Live:** [https://js-racing-main-tau.vercel.app](https://js-racing-main-tau.vercel.app)
+
+## 📸 Screenshots
+<p align="center">
+  <img src="screenshots/screen1.png" width="45%" alt="Gameplay 1">
+  <img src="screenshots/screen2.png" width="45%" alt="Gameplay 2">
+</p>
+<p align="center">
+  <img src="screenshots/screen3.png" width="45%" alt="Gameplay 3">
+  <img src="screenshots/screen4.png" width="45%" alt="Gameplay 4">
+</p>
 
 ## ✨ Features
 
